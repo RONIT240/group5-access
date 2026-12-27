@@ -6,7 +6,7 @@ HELPER_IP = "172.31.2.71"
 checks = [
     (
         "Unapproved user",
-        "getent passwd tempguest",
+        "sudo -n passwd -S tempguest",
         "HIGH"
     ),
     (
@@ -21,12 +21,12 @@ checks = [
     ),
     (
         "Insecure folder permissions",
-        "stat -c '%a %n' /srv/finance-test",
+        "sudo -n stat -c '%a %n' /srv/finance-test",
         "HIGH"
     ),
     (
         "Incorrect file ownership",
-        "stat -c '%U:%G %n' /srv/finance-test/financial-record.txt",
+        "sudo -n stat -c '%U:%G %n' /srv/finance-test/financial-record.txt",
         "MEDIUM"
     )
 ]
@@ -52,7 +52,7 @@ for name, command, risk in checks:
     output = result.stdout.strip()
 
     if name == "Unapproved user":
-        detected = bool(output)
+        detected = bool(output) and len(output.split()) > 1 and output.split()[1] != "L"
     elif name == "Incorrect group membership":
         detected = output != "finance"
     elif name == "Unexpected sudo access":
