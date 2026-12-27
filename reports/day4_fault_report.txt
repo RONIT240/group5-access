@@ -1,0 +1,7 @@
+DAY 4 SECURITY FAULT REPORT
+=============================================
+[HIGH] Unapproved user: DETECTED - tempguest:x:1011:1011::/home/tempguest:/bin/sh
+[MEDIUM] Incorrect group membership: DETECTED - support
+[HIGH] Unexpected sudo access: DETECTED - hr sudo
+[HIGH] Insecure folder permissions: DETECTED - 777 /srv/finance-test
+[MEDIUM] Incorrect file ownership: DETECTED - hr01:hr /srv/finance-test/financial-record.txt
