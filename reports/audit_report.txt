@@ -1,0 +1,15 @@
+ACCESS AUDIT - DAY 3 PYTHON REPORT
+========================================
+Approved users: 10
+Actual users found: 10
+
+FINDINGS
+----------------------------------------
+[LOW] No access differences found.
+
+CHECK SUMMARY
+User existence: checked
+Group membership: checked
+Sudo group membership: checked
+
+Read-only audit. No accounts or permissions changed.
