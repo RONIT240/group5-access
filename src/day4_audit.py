@@ -1,7 +1,7 @@
 import subprocess
 
 SSH_KEY = "/home/ubuntu/.ssh/access_audit_helper"
-HELPER_IP = "172.31.2.71"
+HELPER_IP = "172.31.0.98"
 
 checks = [
     (
