@@ -1,11 +1,11 @@
 ACCESS AUDIT - DAY 3 PYTHON REPORT
 ========================================
 Approved users: 10
-Actual users found: 10
+Actual users found: 11
 
 FINDINGS
 ----------------------------------------
-[LOW] No access differences found.
+[HIGH] Unapproved user: tempguest
 
 CHECK SUMMARY
 User existence: checked

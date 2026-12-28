@@ -6,7 +6,7 @@ APPROVED_FILE = Path("config/approved-users.csv")
 REPORT_DIR = Path("reports")
 REPORT_FILE = REPORT_DIR / "audit_report.txt"
 
-HELPER_IP = "172.31.2.71"
+HELPER_IP = "172.31.0.98"
 SSH_KEY = str(Path.home() / ".ssh" / "access_audit_helper")
 
 

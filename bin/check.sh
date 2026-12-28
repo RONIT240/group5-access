@@ -1,6 +1,6 @@
 #!/bin/bash
 
-HELPER="172.31.2.71"
+HELPER="172.31.0.98"
 KEY="$HOME/.ssh/access_audit_helper"
 
 SSH="ssh -i $KEY -o BatchMode=yes -o ConnectTimeout=5 ubuntu@$HELPER"
