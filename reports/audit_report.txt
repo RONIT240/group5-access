@@ -19,3 +19,15 @@ Unapproved account tempguest was locked.
 Account was retained; no user or files were deleted.
 Backup archive verified and extraction test successful.
 Shared folder permissions verified as 2770.
+
+FINAL DAY 5 VERIFICATION
+------------------------
+The unapproved account tempguest was successfully locked.
+Account status: L (Locked).
+The Python audit detects account existence, not password-lock status.
+The account was retained and not deleted.
+Backup archive listing: successful.
+Backup extraction test: successful.
+Finance, HR and Support folder permissions: 2770.
+Bash security audit: completed.
+GitHub branch: day5-final-testing.
