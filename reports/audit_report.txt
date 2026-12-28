@@ -13,3 +13,9 @@ Group membership: checked
 Sudo group membership: checked
 
 Read-only audit. No accounts or permissions changed.
+ 
+DAY 5 FINAL REMEDIATION
+Unapproved account tempguest was locked.
+Account was retained; no user or files were deleted.
+Backup archive verified and extraction test successful.
+Shared folder permissions verified as 2770.
